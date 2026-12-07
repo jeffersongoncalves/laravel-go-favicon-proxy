@@ -2,6 +2,10 @@
 
 # Laravel Go Favicon Proxy
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-favicon-proxy?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-favicon-proxy/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-favicon-proxy/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-favicon-proxy/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-favicon-proxy?style=flat-square)](LICENSE.md)
+
 A same-origin favicon proxy for [Laravel for Go](https://go.laravel.com):
 
 - fetches a domain's icon from an upstream (Google's favicon service by default);
